@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ambientaço - Agro Forte e Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <span class="pixel-text">AMBIENTAÇO</span>
+        </div>
+        <nav class="nav-menu">
+            <a href="#inicio" class="btn-nav">Início</a>
+            <a href="#conteudo" class="btn-nav">Produção</a>
+            <a href="#quiz-section" class="btn-nav">Desafio Quiz</a>
+        </nav>
+        <div class="search-container">
+            <input type="text" placeholder="Buscar no Ambientaço..." class="search-input">
+            <button class="btn-search">⛏️</button>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero-banner">
+        <div class="banner-overlay"></div>
+        <div class="banner-content">
+            <h1>AGRO FORTE,<br><span class="highlight">FUTURO SUSTENTÁVEL</span></h1>
+            <p>O equilíbrio perfeito entre a força da produção e o respeito ao meio ambiente.</p>
+            <a href="#conteudo" class="btn-cta">EXPLORAR MUNDO</a>
+        </div>
+    </section>
+
+    <main id="conteudo" class="info-container">
+        <h2 class="section-title">Pilares do Nosso Futuro</h2>
+        
+        <div class="info-grid">
+            <div class="info-card">
+                <div class="card-icon">🌱</div>
+                <h3>Lavoura Tecnológica</h3>
+                <p>O uso de inteligência artificial e drones no campo otimiza o plantio, reduz o desperdício de sementes e monitora a saúde da plantação em tempo real.</p>
+            </div>
+
+            <div class="info-card">
+                <div class="card-icon">💧</div>
+                <h3>Manejo de Água</h3>
+                <p>Sistemas de irrigação gota a gota e captação de água da chuva garantem que cada gota conte, mantendo o solo úmido sem esgotar os recursos hídricos.</p>
+            </div>
+
+            <div class="info-card">
+                <div class="card-icon">🌲</div>
+                <h3>Reflorestamento</h3>
+                <p>Integrar florestas nativas com áreas de pastagem (ILPF) protege a biodiversidade local, cria barreiras naturais contra pragas e enriquece o solo.</p>
+            </div>
+
+            <div class="info-card">
+                <div class="card-icon">☀️</div>
+                <h3>Energia Limpa</h3>
+                <p>A produção não para: fazendas sustentáveis utilizam painéis solares e biomassa para gerar a própria energia, reduzindo a pegada de carbono a zero.</p>
+            </div>
+        </div>
+    </main>
+
+    <section id="quiz-section" class="quiz-container">
+        <div class="quiz-box">
+            <h2>⚡ DESAFIO AMBIENTAÇO ⚡</h2>
+            <p class="quiz-subtitle">Prove que você entende de Agro Sustentável!</p>
+            <hr class="pixel-divider">
+            
+            <div id="quiz-window">
+                <div id="question-container">
+                    <p id="question-text">Carregando pergunta...</p>
+                    <div id="answer-buttons" class="btn-grid">
+                        </div>
+                </div>
+                <div id="result-container" class="hide">
+                    <h3>Resultado</h3>
+                    <p id="result-text"></p>
+                    <button id="restart-btn" class="btn-cta">Jogar Novamente 🔄</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 Ambientaço. Construindo um futuro bloco a bloco.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
